@@ -1,1 +1,1 @@
-Welcome to the MovieCat wiki!
+Nothing's here yet. Head on over to [[Ideas]].
