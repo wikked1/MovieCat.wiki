@@ -4,14 +4,16 @@ These ideas are unsorted. Some of them are good ideas, some of them are hairbrai
 ### The Discord Channel
 It's easy, it's right there, it's implemented. Downside is it's hard to collaboratively maintain, since Discord users can't edit each other's chat messages.
 ### Google Docs
-Collaborative editing! Yay! Bot can't read it yet, but I don't see any reason why it couldn't.
+Collaborative editing! Yay! Bot can't read it yet, but I don't see any reason why it couldn't. Easy, effective, free.
 ### Custom webpage
-MovieCat could have its own custom webpage where people can edit movie list.
+MovieCat could have its own custom webpage where people can edit the movie list. 
+The list could be rank ordered (drag'n'drop re-ordering).
 Movie list can be exported (and imported) as csv/excel so no worries about data getting lost.
-** Fun things this could enable:
-*** Everyone can give a 'star' ranking to the shows according to how much they like the
-*** The bot could suggest a movie that everyone that's chatted in #movies in the last say (4 hours) has rated highly
-*** The bot could keep track of when a movie was last streamed, so it can suggest a movie that hasn't been streamed lately
+* Fun things this could enable:
+** Everyone can give a star rating to the movies/shows according to how much they like them
+** Ratings can be private so no feelings get hurt (depends on what ppl want, can be public too
+** The bot could suggest a movie/show that everyone that's chatted in #movies in the last say (4 hours) has rated highly
+** The bot could keep track of when a movie was last streamed, so it can suggest a movie that hasn't been streamed lately
 
 ## Commands
 ### Existing commands
