@@ -8,7 +8,7 @@ Collaborative editing! Yay! Bot can't read it yet, but I don't see any reason wh
 ### Custom webpage
 MovieCat could have its own custom webpage where people can edit the movie list. 
 The list could be rank ordered (drag'n'drop re-ordering).
-Movie list can be exported (and imported) as csv/excel so no worries about data getting lost.  
+Movie list can be exported (and imported) as spreadsheet, so no worries about data getting lost.  
 Fun things this could enable:
 * Everyone can give a star rating to the movies/shows according to how much they like them
 * Ratings can be private so no feelings get hurt (depends on what ppl want, can be public too
