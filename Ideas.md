@@ -26,3 +26,8 @@ Fun things this could enable:
     * e.g. `~movie trashy or campy or sci-fi`  would pull a random movie from any category that had any of those words in them
     * e.g. `~movie trashy sci-fi` would pull a movie from a category that had both the words "sci-fi" and "trashy" in the category name
 * `~categories [categories]` - lists all categories that match [categories]
+* `~vote` - start an in-discord vote (via reaction emojis) for a randomly chosen movie
+* `~vote [list of movies]` - start an in-discord vote from a supplied list of movies
+* `~vote [categories]` - start an in-discord vote on ~3 movies chosen randomly from [categories]
+
+
