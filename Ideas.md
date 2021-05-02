@@ -14,9 +14,15 @@ Fun things this could enable:
 * Ratings can be private so no feelings get hurt (depends on what ppl want, can be public too)
 * The bot could suggest a movie/show that everyone that's chatted in #movies in the last say (4 hours) has rated highly
 * The bot could keep track of when a movie was last streamed, so it can suggest a movie that hasn't been streamed lately
+* Movies can be tagged with any number of genres/categories
 
 ## Commands
 ### Existing commands
+* `~movie` - random movie from the list of all movies  
+* `~categories` - lists all categories and the number of movies in each
 
-Random movie from a subset of categories.  e.g. `~movie trashy or campy or sci-fi`  would pull a random movie from any category that had any of those words in them
-- Instead of Google Docs, maintain a webpage where people can enter movies and categorize them. Ppl can 'star' the movies they like, then you can do `~
+### New command ideas
+* `~movie [categories]` - random movie chosen only from the desired [categories]
+    * e.g. `~movie trashy or campy or sci-fi`  would pull a random movie from any category that had any of those words in them
+    * e.g. `~movie trashy sci-fi` would pull a movie from a category that had both the words "sci-fi" and "trashy" in the category name
+* `~categories [categories]` - lists all categories that match [categories]
