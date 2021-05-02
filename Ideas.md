@@ -1,4 +1,3 @@
-# Ideas
 These ideas are unsorted. Some of them are good ideas, some of them are hairbrained. Some don't make sense together combined into the same bot. That's OK, we'll figure it out along the way.
 
 ## The Movie List Data Source
