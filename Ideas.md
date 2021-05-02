@@ -10,10 +10,10 @@ MovieCat could have its own custom webpage where people can edit the movie list.
 The list could be rank ordered (drag'n'drop re-ordering).
 Movie list can be exported (and imported) as csv/excel so no worries about data getting lost.
 * Fun things this could enable:
-** Everyone can give a star rating to the movies/shows according to how much they like them
-** Ratings can be private so no feelings get hurt (depends on what ppl want, can be public too
-** The bot could suggest a movie/show that everyone that's chatted in #movies in the last say (4 hours) has rated highly
-** The bot could keep track of when a movie was last streamed, so it can suggest a movie that hasn't been streamed lately
+    * Everyone can give a star rating to the movies/shows according to how much they like them
+    * Ratings can be private so no feelings get hurt (depends on what ppl want, can be public too
+    * The bot could suggest a movie/show that everyone that's chatted in #movies in the last say (4 hours) has rated highly
+    * The bot could keep track of when a movie was last streamed, so it can suggest a movie that hasn't been streamed lately
 
 ## Commands
 ### Existing commands
